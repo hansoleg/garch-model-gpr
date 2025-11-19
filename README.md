@@ -1,6 +1,6 @@
-## GARCH Model – Coursework Project (Short README)
+## GARCH Model
 
-This repository contains material developed as part of a master thesis.  
+This repository contains material developed as part of a school project.  
 The work builds on the thesis topic examining how geopolitical tension affects the relationship between selected commodities and financial indices.
 
 ### Background
