@@ -1,17 +1,16 @@
-## GARCH Model
+# GARCH Models and Geopolitical Risk — Commodity–Equity Co-movement
 
-This repository contains material developed as part of a school project.  
-The work builds on the thesis topic examining how geopolitical tension affects the relationship between selected commodities and financial indices.
+An empirical study of how geopolitical tension affects the relationship between commodity prices and equity indices, using multivariate GARCH frameworks.
 
-### Background
-The analysis extends the work of Triki & Maatoug (2021) and studies how commodities such as gold and oil co-move with equity indices (e.g., S&P 500, OBX) under varying levels of geopolitical tension, represented by the Caldara & Iacoviello (2022) index.
+## Background
 
-Using multivariate regression frameworks — primarily **DCC-GARCH** and **Copula-GARCH** — the results suggest that:
-- Gold acts as a strong diversifier and safe haven for the S&P 500, especially during high-tension periods.
-- Evidence for oil as a hedge for OBX is present, though patterns are weaker and less consistent.
+The analysis examines how gold and oil co-move with equity indices (S&P 500, OBX) under varying levels of geopolitical tension, proxied by the Caldara & Iacoviello (2022) GPR index. The approach extends Triki & Maatoug (2021) and models time-varying conditional correlations using DCC-GARCH and Copula-GARCH.
 
-### Repository Contents
-- **GARCH_model_GPR.r** — Script implementing the GARCH-based models used in the analysis  
-- **data_commodities.xlsx** — Input data used for testing the models (cleaned and prepared)
+Results:
+- Gold acts as a strong diversifier and safe haven for the S&P 500, especially during high-tension periods
+- Evidence for oil as a hedge for OBX is present, though patterns are weaker and less consistent
 
-This repository is a minimal representation of parts of the modelling work and is not a full reproduction of the thesis.
+## Repository Contents
+
+- **GARCH_model_GPR.r** — R script implementing the DCC-GARCH and Copula-GARCH models
+- **data_commodities.xlsx** — Input data (cleaned and prepared)
